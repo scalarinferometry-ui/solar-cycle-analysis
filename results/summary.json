@@ -1,0 +1,56 @@
+{
+  "data_source": "downloaded from SILSO",
+  "first_month": "1749-01",
+  "last_month": "2026-11",
+  "n_months": 3335,
+  "fft_strongest_period_years": 11.12,
+  "fft_half_power_range_years": [
+    10.69,
+    11.12
+  ],
+  "fft_spacing_near_peak_years": 0.45,
+  "fft_top_periods": [
+    {
+      "period_years": 11.12,
+      "relative_power": 1.0
+    },
+    {
+      "period_years": 10.69,
+      "relative_power": 0.69
+    },
+    {
+      "period_years": 9.93,
+      "relative_power": 0.44
+    },
+    {
+      "period_years": 11.58,
+      "relative_power": 0.25
+    },
+    {
+      "period_years": 8.42,
+      "relative_power": 0.14
+    }
+  ],
+  "n_complete_cycles": 24,
+  "mean_length": 11.03,
+  "std_length": 1.18,
+  "shortest": [
+    2,
+    9.0
+  ],
+  "longest": [
+    4,
+    13.58
+  ],
+  "mean_peak": 178.0,
+  "weakest_peak": [
+    6,
+    81.2
+  ],
+  "strongest_peak": [
+    19,
+    285.0
+  ],
+  "corr_rise_vs_peak": -0.74,
+  "corr_length_vs_next_peak": -0.7
+}
